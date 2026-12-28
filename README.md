@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="DODİ Player Banner" width="100%" />
+  <img src="assets/images/banner.png" alt="DODİ Player Banner" width="100%" />
 </p>
 
 <h1 align="center">DODİ Player</h1>
