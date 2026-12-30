@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not share your playlist address, username or password here.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [Windows, Android phone or tablet, Android TV or TV box, Amazon Fire TV]
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and system version
+      placeholder: Pixel 8, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Dodi version
+      description: You can find it in Settings > About.
+      placeholder: 1.0.54 Beta 2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell us what you did, what you expected and what you saw. Screenshots help.
+    validations:
+      required: true
