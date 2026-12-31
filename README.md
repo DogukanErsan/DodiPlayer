@@ -87,10 +87,10 @@ After the first install, the app offers updates by itself. Newer Fire TV sticks 
 
 ### Multi-screen (beta)
 
-Live channels, movies and series side by side, up to 4 at once if your device and subscription allow it.
+Live channels, movies and series side by side, up to 3 at once if your device and subscription allow it.
 
 <p align="center">
-  <img src="assets/screenshots/multi-screen.webp" alt="Five streams playing at the same time" width="100%" />
+  <img src="assets/screenshots/multi-screen.webp" alt="Several streams playing at the same time" width="100%" />
 </p>
 
 ## Features
