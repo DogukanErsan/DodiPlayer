@@ -38,7 +38,7 @@
 | **Windows 10 / 11** (64-bit) | [Dodi Player 1.0.52](../../releases/tag/windows-v1.0.52) | `Dodi-Player-Setup-….exe` |
 | **Android phone or tablet** (7.0+) | [Dodi Player 1.0.51](../../releases/tag/android-v1.0.51) | `arm64-v8a` for most devices, `armeabi-v7a` for older ones |
 | **Android TV or TV box** (7.0+) | [Dodi TV 1.0.51](../../releases/tag/tv-v1.0.51) | `armeabi-v7a` for most boxes, `arm64-v8a` for 64-bit systems |
-| **Amazon Fire TV** | [Dodi TV 1.0.54 Beta 6](../../releases/tag/tv-v1.0.54-beta.6) (no stable version yet) | `arm64-v8a` first; if it says "App not installed", use `armeabi-v7a` |
+| **Amazon Fire TV** | [Dodi TV 1.0.6 Beta](../../releases/tag/tv-v1.0.6-beta) (no stable version yet) | `arm64-v8a` first; if it says "App not installed", use `armeabi-v7a` |
 
 After the first install, the app offers updates by itself. Newer Fire TV sticks with Vega OS cannot run Android apps, so Dodi TV does not work on them.
 
