@@ -35,10 +35,10 @@
 
 | Device | Stable | Beta | Which file? |
 |---|---|---|---|
-| **Windows 10 / 11** (64-bit) | [Dodi Player 1.0.52](../../releases/tag/windows-v1.0.52) | [1.0.6 Beta 12](../../releases/tag/windows-v1.0.6-beta.12) | `Dodi-Player-Setup-….exe` |
-| **Android phone or tablet** (7.0+) | [Dodi Player 1.0.51](../../releases/tag/android-v1.0.51) | [1.0.6 Beta 12](../../releases/tag/android-v1.0.6-beta.12) | `arm64-v8a` for most devices, `armeabi-v7a` for older ones |
-| **Android TV or TV box** (7.0+) | [Dodi TV 1.0.51](../../releases/tag/tv-v1.0.51) | [1.0.6 Beta 12](../../releases/tag/tv-v1.0.6-beta.12) | `armeabi-v7a` for most boxes, `arm64-v8a` for 64-bit systems |
-| **Amazon Fire TV** | Not yet | [1.0.6 Beta 12](../../releases/tag/tv-v1.0.6-beta.12) | `arm64-v8a` first; if it says "App not installed", use `armeabi-v7a` |
+| **Windows 10 / 11** (64-bit) | [Dodi Player 1.0.52](../../releases/tag/windows-v1.0.52) | [1.0.6 Beta 13](../../releases/tag/windows-v1.0.6-beta.13) | `Dodi-Player-Setup-….exe` |
+| **Android phone or tablet** (7.0+) | [Dodi Player 1.0.51](../../releases/tag/android-v1.0.51) | [1.0.6 Beta 13](../../releases/tag/android-v1.0.6-beta.13) | `arm64-v8a` for most devices, `armeabi-v7a` for older ones |
+| **Android TV or TV box** (7.0+) | [Dodi TV 1.0.51](../../releases/tag/tv-v1.0.51) | [1.0.6 Beta 13](../../releases/tag/tv-v1.0.6-beta.13) | `armeabi-v7a` for most boxes, `arm64-v8a` for 64-bit systems |
+| **Amazon Fire TV** | Not yet | [1.0.6 Beta 13](../../releases/tag/tv-v1.0.6-beta.13) | `arm64-v8a` first; if it says "App not installed", use `armeabi-v7a` |
 
 After the first install, the app offers updates by itself. Newer Fire TV sticks with Vega OS cannot run Android apps, so Dodi TV does not work on them.
 
@@ -112,7 +112,7 @@ Live channels, movies and series side by side, up to 3 at once if your device an
 - Use your phone as a remote for your TV, with voice typing
 - Cast to Chromecast and DLNA TVs (formats depend on the TV)
 
-**Coming soon:** Google Drive backup
+**In the beta:** back up and sync with your own Google Drive, and two-way sync with Trakt (Trakt sign-in is limited to invited testers for now)
 
 ## Get started
 
