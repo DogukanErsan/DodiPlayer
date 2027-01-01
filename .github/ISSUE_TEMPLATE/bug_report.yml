@@ -24,7 +24,7 @@ body:
     attributes:
       label: Dodi version
       description: You can find it in Settings > About.
-      placeholder: 1.0.6 Beta 8
+      placeholder: 1.0.6 Beta 9
     validations:
       required: true
   - type: textarea
